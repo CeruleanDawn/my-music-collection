@@ -1,0 +1,30 @@
+body {
+  background-color: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  width: 100%;
+}
+
+header {
+  text-align: center; 
+  margin-bottom: 40px;
+}
+
+.album-grid {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; 
+  justify-content: center;
+  max-width: 1200px;
+  width: 90%;
+}
